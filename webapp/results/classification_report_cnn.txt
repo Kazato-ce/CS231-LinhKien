@@ -1,0 +1,12 @@
+              precision    recall  f1-score   support
+
+   capacitor     1.0000    0.3333    0.5000        30
+       diode     0.0000    0.0000    0.0000        30
+    inductor     0.8750    0.9333    0.9032        30
+         led     0.6383    1.0000    0.7792        30
+    resistor     0.6250    1.0000    0.7692        30
+  transistor     0.7500    1.0000    0.8571        30
+
+    accuracy                         0.7111       180
+   macro avg     0.6480    0.7111    0.6348       180
+weighted avg     0.6480    0.7111    0.6348       180

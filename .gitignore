@@ -1,0 +1,15 @@
+# Exclude internal agent guide(s)
+AGENT_GUIDE*.md
+AGENT_GUIDE (1).md
+
+# Python virtualenvs & caches
+.venv/
+webapp/.venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter / Colab temp artifacts
+.ipynb_checkpoints/
+export_linhkien.zip

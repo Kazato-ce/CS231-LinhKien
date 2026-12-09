@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nhận diện linh kiện điện tử – CS231</title>
+  <style>
+    :root {
+      --bg: #f4f6f9;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --primary: #2563eb;
+      --primary-hover: #1d4ed8;
+      --border: #e5e7eb;
+      --danger-bg: #fef2f2;
+      --danger-text: #b91c1c;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.45rem;
+    }
+    .subtitle {
+      margin: 0 0 20px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .drop-zone {
+      display: block;
+      border: 2px dashed #cbd5e1;
+      border-radius: 10px;
+      padding: 24px;
+      text-align: center;
+      cursor: pointer;
+      transition: border-color 0.2s, background-color 0.2s;
+      background: #f8fafc;
+    }
+    .drop-zone.dragover {
+      border-color: var(--primary);
+      background: #eff6ff;
+    }
+    .drop-zone input[type="file"] {
+      display: none;
+    }
+    .preview-wrap {
+      margin-top: 16px;
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+    .preview-wrap img {
+      max-width: 280px;
+      max-height: 240px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      object-fit: contain;
+      background: #fff;
+    }
+    .file-name {
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    .actions {
+      margin-top: 16px;
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+    button {
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      padding: 10px 20px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    button:hover:not(:disabled) {
+      background: var(--primary-hover);
+    }
+    button:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+    }
+    .error-box {
+      display: none;
+      margin-top: 16px;
+      padding: 12px 14px;
+      border-radius: 8px;
+      background: var(--danger-bg);
+      color: var(--danger-text);
+      border: 1px solid #fecaca;
+      font-size: 0.92rem;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+      display: none;
+    }
+    th, td {
+      text-align: left;
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.94rem;
+      vertical-align: top;
+    }
+    th {
+      background: #f9fafb;
+      font-weight: 600;
+    }
+    .note {
+      margin-top: 20px;
+      padding: 12px 14px;
+      background: #fffbeb;
+      border: 1px solid #fde68a;
+      border-radius: 8px;
+      font-size: 0.88rem;
+      color: #92400e;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Phân loại linh kiện điện tử cơ bản (CS231)</h1>
+    <p class="subtitle">6 lớp: Tụ điện, Diode, Cuộn cảm, LED, Điện trở, Transistor (BJT) · Đối chiếu KNN và CNN (LeNet-5)</p>
+
+    <label class="drop-zone" id="dropZone">
+      <input type="file" id="fileInput" accept="image/*">
+      <div><strong>Nhấn để chọn ảnh</strong> hoặc kéo-thả ảnh vào đây (.jpg, .png)</div>
+    </label>
+
+    <div class="preview-wrap" id="previewWrap">
+      <img id="previewImg" alt="Ảnh xem trước">
+      <div class="file-name" id="fileName"></div>
+    </div>
+
+    <div class="actions">
+      <button id="predictBtn" type="button" disabled>Nhận diện</button>
+    </div>
+
+    <div class="error-box" id="errorBox"></div>
+
+    <table id="resultTable">
+      <thead>
+        <tr>
+          <th>Phương pháp</th>
+          <th>Đặc trưng</th>
+          <th>Dự đoán</th>
+          <th>Top-3 (xác suất)</th>
+        </tr>
+      </thead>
+      <tbody id="resultBody"></tbody>
+    </table>
+
+    <div class="note">
+      Kết quả mang tính minh hoạ.
+    </div>
+  </div>
+
+  <script>
+    const dropZone = document.getElementById("dropZone");
+    const fileInput = document.getElementById("fileInput");
+    const previewWrap = document.getElementById("previewWrap");
+    const previewImg = document.getElementById("previewImg");
+    const fileName = document.getElementById("fileName");
+    const predictBtn = document.getElementById("predictBtn");
+    const errorBox = document.getElementById("errorBox");
+    const resultTable = document.getElementById("resultTable");
+    const resultBody = document.getElementById("resultBody");
+
+    let selectedFile = null;
+
+    function showError(msg) {
+      errorBox.textContent = msg;
+      errorBox.style.display = "block";
+    }
+
+    function clearError() {
+      errorBox.textContent = "";
+      errorBox.style.display = "none";
+    }
+
+    function setFile(file) {
+      clearError();
+      selectedFile = file || null;
+      if (!selectedFile) {
+        previewWrap.style.display = "none";
+        predictBtn.disabled = true;
+        return;
+      }
+      fileName.textContent = selectedFile.name;
+      if (selectedFile.type && selectedFile.type.startsWith("image/")) {
+        const reader = new FileReader();
+        reader.onload = (e) => {
+          previewImg.src = e.target.result;
+          previewImg.style.display = "block";
+        };
+        reader.readAsDataURL(selectedFile);
+      } else {
+        previewImg.removeAttribute("src");
+        previewImg.style.display = "none";
+      }
+      previewWrap.style.display = "flex";
+      predictBtn.disabled = false;
+    }
+
+    fileInput.addEventListener("change", () => setFile(fileInput.files[0]));
+
+    dropZone.addEventListener("dragover", (e) => {
+      e.preventDefault();
+      dropZone.classList.add("dragover");
+    });
+
+    dropZone.addEventListener("dragleave", () => dropZone.classList.remove("dragover"));
+
+    dropZone.addEventListener("drop", (e) => {
+      e.preventDefault();
+      dropZone.classList.remove("dragover");
+      if (e.dataTransfer.files && e.dataTransfer.files.length > 0) {
+        setFile(e.dataTransfer.files[0]);
+      }
+    });
+
+    function formatTop3(top3) {
+      if (!Array.isArray(top3) || top3.length === 0) return "—";
+      return top3.map((item) => `${item.label} (${(item.prob * 100).toFixed(1)}%)`).join(", ");
+    }
+
+    predictBtn.addEventListener("click", async () => {
+      if (!selectedFile) return;
+      clearError();
+      predictBtn.disabled = true;
+      predictBtn.textContent = "Đang xử lý...";
+
+      const formData = new FormData();
+      formData.append("image", selectedFile);
+
+      try {
+        const res = await fetch("/predict", { method: "POST", body: formData });
+        const data = await res.json();
+        if (!res.ok) {
+          resultTable.style.display = "none";
+          showError(data.error || "Có lỗi xảy ra khi nhận diện.");
+          return;
+        }
+
+        resultBody.replaceChildren();
+        for (const row of data.results || []) {
+          const tr = document.createElement("tr");
+
+          const tdMethod = document.createElement("td");
+          tdMethod.textContent = row.method ?? "";
+          tr.appendChild(tdMethod);
+
+          const tdFeat = document.createElement("td");
+          tdFeat.textContent = row.feature ?? "";
+          tr.appendChild(tdFeat);
+
+          const tdLabel = document.createElement("td");
+          tdLabel.textContent = row.label ?? "";
+          tr.appendChild(tdLabel);
+
+          const tdTop3 = document.createElement("td");
+          tdTop3.textContent = formatTop3(row.top3);
+          tr.appendChild(tdTop3);
+
+          resultBody.appendChild(tr);
+        }
+        resultTable.style.display = "table";
+      } catch (_err) {
+        resultTable.style.display = "none";
+        showError("Không kết nối được tới máy chủ Flask.");
+      } finally {
+        predictBtn.disabled = false;
+        predictBtn.textContent = "Nhận diện";
+      }
+    });
+  </script>
+</body>
+</html>

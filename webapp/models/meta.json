@@ -1,0 +1,29 @@
+{
+  "class_names": [
+    "capacitor",
+    "diode",
+    "inductor",
+    "led",
+    "resistor",
+    "transistor"
+  ],
+  "img_size": 128,
+  "feature": {
+    "knn": "moments"
+  },
+  "knn_params": {
+    "metric": "braycurtis",
+    "n_neighbors": 1,
+    "weights": "uniform"
+  },
+  "best_cnn_optimizer": "Lion",
+  "versions": {
+    "python": "3.13.18",
+    "numpy": "2.4.6",
+    "scikit-learn": "1.6.1",
+    "opencv": "5.1.0",
+    "tensorflow": "2.21.0",
+    "pandas": "2.2.3"
+  },
+  "seed": 42
+}

@@ -1,0 +1,11 @@
+path,true,pred_A,pred_B
+/content/drive/MyDrive/Thị Giác Máy Tính/CS231_LinhKien/DATA/test/capacitor/capacitor_test_022.jpg,capacitor,capacitor,diode
+/content/drive/MyDrive/Thị Giác Máy Tính/CS231_LinhKien/DATA/test/diode/diode_test_004.jpg,diode,diode,transistor
+/content/drive/MyDrive/Thị Giác Máy Tính/CS231_LinhKien/DATA/test/diode/diode_test_005.jpg,diode,diode,transistor
+/content/drive/MyDrive/Thị Giác Máy Tính/CS231_LinhKien/DATA/test/diode/diode_test_006.jpg,diode,diode,transistor
+/content/drive/MyDrive/Thị Giác Máy Tính/CS231_LinhKien/DATA/test/diode/diode_test_011.jpg,diode,diode,transistor
+/content/drive/MyDrive/Thị Giác Máy Tính/CS231_LinhKien/DATA/test/diode/diode_test_016.jpg,diode,diode,transistor
+/content/drive/MyDrive/Thị Giác Máy Tính/CS231_LinhKien/DATA/test/diode/diode_test_018.jpg,diode,diode,led
+/content/drive/MyDrive/Thị Giác Máy Tính/CS231_LinhKien/DATA/test/diode/diode_test_021.jpg,diode,diode,transistor
+/content/drive/MyDrive/Thị Giác Máy Tính/CS231_LinhKien/DATA/test/diode/diode_test_022.jpg,diode,diode,transistor
+/content/drive/MyDrive/Thị Giác Máy Tính/CS231_LinhKien/DATA/test/diode/diode_test_023.jpg,diode,diode,inductor

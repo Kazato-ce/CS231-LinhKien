@@ -1,0 +1,52 @@
+[
+  {
+    "file": "capacitor_capacitor_test_001.jpg",
+    "true": "capacitor",
+    "knn": "capacitor"
+  },
+  {
+    "file": "capacitor_capacitor_test_019.jpg",
+    "true": "capacitor",
+    "knn": "capacitor"
+  },
+  {
+    "file": "diode_diode_test_007.jpg",
+    "true": "diode",
+    "knn": "diode"
+  },
+  {
+    "file": "diode_diode_test_025.jpg",
+    "true": "diode",
+    "knn": "transistor"
+  },
+  {
+    "file": "inductor_inductor_test_013.jpg",
+    "true": "inductor",
+    "knn": "inductor"
+  },
+  {
+    "file": "led_led_test_001.jpg",
+    "true": "led",
+    "knn": "led"
+  },
+  {
+    "file": "led_led_test_019.jpg",
+    "true": "led",
+    "knn": "led"
+  },
+  {
+    "file": "resistor_resistor_test_007.jpg",
+    "true": "resistor",
+    "knn": "resistor"
+  },
+  {
+    "file": "resistor_resistor_test_025.jpg",
+    "true": "resistor",
+    "knn": "resistor"
+  },
+  {
+    "file": "transistor_transistor_test_013.jpg",
+    "true": "transistor",
+    "knn": "transistor"
+  }
+]
