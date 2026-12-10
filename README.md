@@ -1,6 +1,6 @@
 # Đồ án CS231 – Phân loại 6 loại linh kiện điện tử cơ bản
 
-Đồ án môn **CS231 – Nhập môn Thị giác máy tính**: phân loại 6 loại linh kiện điện tử cơ bản bằng **Bài 1 (KNN + đặc trưng màu)** và **Bài 3 (CNN kiểu LeNet-5)**, kèm ứng dụng web Flask demo local.
+Đồ án môn **CS231 – Nhập môn Thị giác máy tính**: phân loại 6 loại linh kiện điện tử cơ bản bằng **KNN + đặc trưng màu** và **CNN kiểu LeNet-5**, kèm ứng dụng web Flask demo local.
 
 ## Cấu trúc thư mục
 ```text
