@@ -16,7 +16,7 @@
     "n_neighbors": 1,
     "weights": "uniform"
   },
-  "best_cnn_optimizer": "Lion",
+  "best_cnn_optimizer": "Adam",
   "versions": {
     "python": "3.13.18",
     "numpy": "2.4.6",
