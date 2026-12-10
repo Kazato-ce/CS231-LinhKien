@@ -8,10 +8,10 @@
 ├── Data/
 │   ├── train/{capacitor,diode,inductor,led,resistor,transistor}/
 │   └── test/{capacitor,diode,inductor,led,resistor,transistor}/
-├── CS231_LinhKien.ipynb    # Notebook Colab (Bài 1 + Bài 3 + export)
+├── CS231_LinhKien.ipynb    # Notebook Colab 
 └── webapp/
     ├── app.py              # Flask server (KNN + CNN LeNet-5)
-    ├── features.py         # Khớp 100% với notebook Colab
+    ├── features.py         
     ├── check_parity.py     # Kiểm tra khớp kết quả KNN Colab ↔ local
     ├── requirements.txt
     ├── models/             # Đặt knn.joblib, cnn.keras, meta.json tại đây
