@@ -20,7 +20,7 @@
 
 ## Quy trình chạy
 1. Đưa ảnh 6 lớp vào `Data/train/*` và `Data/test/*`, sau đó tải lên Google Drive tại `MyDrive/CS231_LinhKien/data`.
-2. Mở [CS231_LinhKien.ipynb](CS231_LinhKien.ipynb) trên Google Colab, điền thông tin sinh viên ở Ô 0 và chạy **Runtime → Run all**.
+2. Mở [CS231_LinhKien.ipynb](CS231_LinhKien.ipynb) trên Google Colab chạy **Runtime → Run all**.
 3. Tải `export_linhkien.zip` về và giải nén đè vào `webapp/`.
 4. Tạo môi trường ảo (Python 3.10–3.12), ghim đúng phiên bản từ `models/meta.json["versions"]` vào `webapp/requirements.txt`, cài đặt và chạy:
    ```bash
