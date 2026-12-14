@@ -1,0 +1,46 @@
+path,true,pred_A,pred_B
+/content/drive/MyDrive/CS231/CS231-LinhKien-main/data/test/capacitor/capacitor_test_008.jpg,capacitor,inductor,diode
+/content/drive/MyDrive/CS231/CS231-LinhKien-main/data/test/resistor/resistor_test_001.jpg,resistor,led,capacitor
+/content/drive/MyDrive/CS231/CS231-LinhKien-main/data/test/resistor/resistor_test_002.jpg,resistor,led,capacitor
+/content/drive/MyDrive/CS231/CS231-LinhKien-main/data/test/resistor/resistor_test_003.jpg,resistor,led,capacitor
+/content/drive/MyDrive/CS231/CS231-LinhKien-main/data/test/resistor/resistor_test_004.jpg,resistor,led,capacitor
+/content/drive/MyDrive/CS231/CS231-LinhKien-main/data/test/resistor/resistor_test_005.jpg,resistor,diode,capacitor
+/content/drive/MyDrive/CS231/CS231-LinhKien-main/data/test/resistor/resistor_test_006.jpg,resistor,led,capacitor
+/content/drive/MyDrive/CS231/CS231-LinhKien-main/data/test/resistor/resistor_test_007.jpg,resistor,diode,capacitor
+/content/drive/MyDrive/CS231/CS231-LinhKien-main/data/test/resistor/resistor_test_008.jpg,resistor,led,capacitor
+/content/drive/MyDrive/CS231/CS231-LinhKien-main/data/test/resistor/resistor_test_009.jpg,resistor,led,capacitor
+/content/drive/MyDrive/CS231/CS231-LinhKien-main/data/test/resistor/resistor_test_010.jpg,resistor,led,capacitor
+/content/drive/MyDrive/CS231/CS231-LinhKien-main/data/test/resistor/resistor_test_011.jpg,resistor,led,capacitor
+/content/drive/MyDrive/CS231/CS231-LinhKien-main/data/test/resistor/resistor_test_012.jpg,resistor,led,capacitor
+/content/drive/MyDrive/CS231/CS231-LinhKien-main/data/test/resistor/resistor_test_013.jpg,resistor,led,capacitor
+/content/drive/MyDrive/CS231/CS231-LinhKien-main/data/test/resistor/resistor_test_014.jpg,resistor,diode,capacitor
+/content/drive/MyDrive/CS231/CS231-LinhKien-main/data/test/resistor/resistor_test_015.jpg,resistor,led,capacitor
+/content/drive/MyDrive/CS231/CS231-LinhKien-main/data/test/resistor/resistor_test_016.jpg,resistor,diode,capacitor
+/content/drive/MyDrive/CS231/CS231-LinhKien-main/data/test/resistor/resistor_test_017.jpg,resistor,diode,capacitor
+/content/drive/MyDrive/CS231/CS231-LinhKien-main/data/test/resistor/resistor_test_018.jpg,resistor,led,capacitor
+/content/drive/MyDrive/CS231/CS231-LinhKien-main/data/test/resistor/resistor_test_019.jpg,resistor,led,capacitor
+/content/drive/MyDrive/CS231/CS231-LinhKien-main/data/test/resistor/resistor_test_020 (1).jpg,resistor,led,capacitor
+/content/drive/MyDrive/CS231/CS231-LinhKien-main/data/test/resistor/resistor_test_020 (10).jpg,resistor,led,capacitor
+/content/drive/MyDrive/CS231/CS231-LinhKien-main/data/test/resistor/resistor_test_020 (11).jpg,resistor,diode,capacitor
+/content/drive/MyDrive/CS231/CS231-LinhKien-main/data/test/resistor/resistor_test_020 (2).jpg,resistor,diode,capacitor
+/content/drive/MyDrive/CS231/CS231-LinhKien-main/data/test/resistor/resistor_test_020 (3).jpg,resistor,diode,capacitor
+/content/drive/MyDrive/CS231/CS231-LinhKien-main/data/test/resistor/resistor_test_020 (4).jpg,resistor,led,capacitor
+/content/drive/MyDrive/CS231/CS231-LinhKien-main/data/test/resistor/resistor_test_020 (5).jpg,resistor,led,capacitor
+/content/drive/MyDrive/CS231/CS231-LinhKien-main/data/test/resistor/resistor_test_020 (6).jpg,resistor,led,capacitor
+/content/drive/MyDrive/CS231/CS231-LinhKien-main/data/test/resistor/resistor_test_020 (7).jpg,resistor,diode,capacitor
+/content/drive/MyDrive/CS231/CS231-LinhKien-main/data/test/resistor/resistor_test_020 (8).jpg,resistor,led,capacitor
+/content/drive/MyDrive/CS231/CS231-LinhKien-main/data/test/resistor/resistor_test_020 (9).jpg,resistor,led,capacitor
+/content/drive/MyDrive/CS231/CS231-LinhKien-main/data/test/transistor/transistor_test_001.jpg,transistor,inductor,led
+/content/drive/MyDrive/CS231/CS231-LinhKien-main/data/test/transistor/transistor_test_003.jpg,transistor,inductor,diode
+/content/drive/MyDrive/CS231/CS231-LinhKien-main/data/test/transistor/transistor_test_005.jpg,transistor,inductor,led
+/content/drive/MyDrive/CS231/CS231-LinhKien-main/data/test/transistor/transistor_test_007.jpg,transistor,inductor,led
+/content/drive/MyDrive/CS231/CS231-LinhKien-main/data/test/transistor/transistor_test_009.jpg,transistor,inductor,led
+/content/drive/MyDrive/CS231/CS231-LinhKien-main/data/test/transistor/transistor_test_011.jpg,transistor,inductor,led
+/content/drive/MyDrive/CS231/CS231-LinhKien-main/data/test/transistor/transistor_test_013.jpg,transistor,inductor,led
+/content/drive/MyDrive/CS231/CS231-LinhKien-main/data/test/transistor/transistor_test_015.jpg,transistor,inductor,led
+/content/drive/MyDrive/CS231/CS231-LinhKien-main/data/test/transistor/transistor_test_017.jpg,transistor,inductor,led
+/content/drive/MyDrive/CS231/CS231-LinhKien-main/data/test/transistor/transistor_test_021.jpg,transistor,inductor,led
+/content/drive/MyDrive/CS231/CS231-LinhKien-main/data/test/transistor/transistor_test_023.jpg,transistor,inductor,led
+/content/drive/MyDrive/CS231/CS231-LinhKien-main/data/test/transistor/transistor_test_025.jpg,transistor,inductor,led
+/content/drive/MyDrive/CS231/CS231-LinhKien-main/data/test/transistor/transistor_test_027.jpg,transistor,inductor,led
+/content/drive/MyDrive/CS231/CS231-LinhKien-main/data/test/transistor/transistor_test_029.jpg,transistor,inductor,led

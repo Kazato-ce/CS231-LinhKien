@@ -1,0 +1,7 @@
+feature,dim,cv_acc_tuned,test_acc_fixed_rgb_params,test_acc_tuned,best_params
+hsv8,512,1.0,0.9722222222222222,0.9722222222222222,"{'metric': 'canberra', 'n_neighbors': 1, 'weights': 'uniform'}"
+rgb256,768,1.0,0.6555555555555556,0.6555555555555556,"{'metric': 'canberra', 'n_neighbors': 1, 'weights': 'uniform'}"
+moments,9,0.9986111111111111,0.5777777777777777,0.7166666666666667,"{'metric': 'braycurtis', 'n_neighbors': 1, 'weights': 'uniform'}"
+dominant,12,0.9916666666666668,0.6666666666666666,0.7166666666666667,"{'metric': 'correlation', 'n_neighbors': 1, 'weights': 'uniform'}"
+hsv8_hog,2276,0.9208333333333332,0.6722222222222223,0.6722222222222223,"{'metric': 'canberra', 'n_neighbors': 1, 'weights': 'uniform'}"
+hog,1764,0.8708333333333333,0.5555555555555556,0.5888888888888889,"{'metric': 'braycurtis', 'n_neighbors': 1, 'weights': 'uniform'}"

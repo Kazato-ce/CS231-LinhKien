@@ -1,0 +1,31 @@
+{
+  "class_names": [
+    "capacitor",
+    "diode",
+    "inductor",
+    "led",
+    "resistor",
+    "transistor"
+  ],
+  "img_size": 128,
+  "feature": {
+    "knn": "hsv8"
+  },
+  "knn_params": {
+    "metric": "canberra",
+    "n_neighbors": 1,
+    "weights": "uniform"
+  },
+  "best_cnn_optimizer": "Adam",
+  "cnn_lr": 0.001,
+  "cnn_max_epochs": 120,
+  "versions": {
+    "python": "3.13.18",
+    "numpy": "2.4.6",
+    "scikit-learn": "1.6.1",
+    "opencv": "4.14.0",
+    "tensorflow": "2.21.0",
+    "pandas": "2.2.3"
+  },
+  "seed": 42
+}

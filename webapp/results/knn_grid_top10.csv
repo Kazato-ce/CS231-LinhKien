@@ -1,0 +1,11 @@
+param_n_neighbors,param_weights,param_metric,mean_test_score
+1,uniform,canberra,1.0
+1,distance,canberra,1.0
+2,distance,canberra,1.0
+6,distance,canberra,1.0
+5,uniform,canberra,1.0
+4,distance,canberra,1.0
+3,distance,canberra,1.0
+3,uniform,canberra,1.0
+5,distance,canberra,1.0
+4,uniform,canberra,0.9986111111111111
