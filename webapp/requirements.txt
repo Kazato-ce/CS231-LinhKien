@@ -1,9 +1,8 @@
-# Thay bằng đúng phiên bản đã in ở Ô 0 của Colab (hoặc lấy từ models/meta.json["versions"])
-# Khuyến nghị Python 3.10–3.12 để tương thích TensorFlow.
-flask
+flask>=3.0
+gunicorn>=22.0; sys_platform != "win32"
 pillow
 joblib
 numpy
 opencv-python-headless
-scikit-learn
-tensorflow
+scikit-learn==1.6.1
+tensorflow==2.21.0
