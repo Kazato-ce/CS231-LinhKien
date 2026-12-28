@@ -1,11 +1,9 @@
 import json
-import os
 from pathlib import Path
 import cv2
 import joblib
 import numpy as np
 from flask import Flask, jsonify, render_template, request
-from werkzeug.middleware.proxy_fix import ProxyFix
 import features as F
 
 BASE = Path(__file__).parent
@@ -38,7 +36,6 @@ except Exception as e:  # web vẫn chạy được phần KNN
     CNN = None
 
 app = Flask(__name__)
-app.wsgi_app = ProxyFix(app.wsgi_app, x_for=1, x_proto=1, x_host=1, x_prefix=1)
 app.config["MAX_CONTENT_LENGTH"] = 10 * 1024 * 1024  # 10 MB
 
 
@@ -53,11 +50,6 @@ def top3(probs):
 @app.errorhandler(413)
 def too_large(_err):
     return jsonify(error="File ảnh vượt quá giới hạn 10 MB"), 413
-
-
-@app.get("/health")
-def health():
-    return jsonify(status="ok", models={"knn": True, "cnn": CNN is not None})
 
 
 @app.get("/")
@@ -103,6 +95,4 @@ def predict():
 
 
 if __name__ == "__main__":
-    port = int(os.environ.get("PORT", "5000"))
-    host = os.environ.get("HOST", "0.0.0.0" if "PORT" in os.environ else "127.0.0.1")
-    app.run(host=host, port=port, debug=False)
+    app.run(host="127.0.0.1", port=5000, debug=False)

@@ -1,8 +1,0 @@
-services:
-  - type: web
-    name: cs231-linhkien-webapp
-    runtime: docker
-    rootDir: webapp
-    dockerfilePath: ./Dockerfile
-    plan: free
-    healthCheckPath: /health
